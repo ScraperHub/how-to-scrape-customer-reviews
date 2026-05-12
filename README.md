@@ -1,3 +1,11 @@
+<a href="https://crawlbase.com/signup?utm_source=github&utm_medium=readme&utm_campaign=crawling_api_banner" target="_blank">
+  <img src="https://github.com/user-attachments/assets/afa4f6e7-25fb-442c-af2f-b4ddcfd62ab2" 
+       alt="crawling-api-cta" 
+       style="max-width: 100%; border: 0;">
+</a>
+
+
+
 # Review Scraper (blog example)
 
 Scrapes customer reviews via the [Crawlbase Crawling API](https://crawlbase.com/docs/crawling-api/), parses structured data (rating, text, date, verified, helpful votes), and writes JSONL. Supports pagination and the [Enterprise Crawler](https://crawlbase.com/docs/crawler) for bulk scale.
